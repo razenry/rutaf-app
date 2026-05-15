@@ -1,0 +1,12 @@
+{
+    "amp.mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.5",
+                "/home/kafka/devs/project/rutaf-app/rutaf-web/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
